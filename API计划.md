@@ -1,0 +1,7 @@
+- tree
+   - parseFromList 数组转树
+   - flat 树打平
+   - flatToMap 树打平为map
+   - map 树映射为新树
+- echarts
+   - renderTheme 渲染主题
