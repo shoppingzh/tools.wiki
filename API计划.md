@@ -5,3 +5,5 @@
    - map 树映射为新树
 - echarts
    - renderTheme 渲染主题
+- clipboard
+   - copy(text: string): Promise<boolean>
