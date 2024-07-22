@@ -4,6 +4,8 @@
    - flatToMap 树打平为map
    - map 树映射为新树
 - echarts
-   - renderTheme 渲染主题
+   - renderTheme(option) 渲染主题
 - clipboard
-   - copy(text: string): Promise<boolean>
+   - copy(text: string): Promise<boolean> 复制文本
+- file
+   - getSizeDetail(): SizeDetail 获取文件大小详情
