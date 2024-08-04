@@ -4,9 +4,9 @@
    - flatToMap 树打平为map
    - map 树映射为新树
 - echarts
-   - renderTheme(option) 渲染主题
+   - [ ] withTheme(option) 渲染主题
 - file
-   - getSizeDetail(): SizeDetail 获取文件大小详情
+   - [ ] getSizeDetail(): SizeDetail 获取文件大小详情
 - dom
    - [x] copyText(text: string): Promise<void> 复制文本
    - [x] getCopiedText(): Promise<string> 获取复制的文本
