@@ -3,7 +3,7 @@
    - [ ] flat 树打平
    - [ ] flatToMap 树打平为map
    - [ ] map 树映射为新树
-   - [ ]iterate
+   - [ ] iterate
 - echarts
    - [ ] withTheme(option) 渲染主题
 - file
