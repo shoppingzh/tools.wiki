@@ -1,9 +1,11 @@
 - tree
    - [x] parseFromList 数组转树
-   - [ ] flat 树打平
-   - [ ] flatToMap 树打平为map
+   - [x] flat 树打平
+   - [x] flatToMap 树打平为map
    - [ ] map 树映射为新树
-   - [ ] iterate
+   - [x] traverse 遍历
+   - [x] find 查找
+   - [x] findFirstLeaf 查找第一个叶子节点
 - echarts
    - [ ] withTheme(option) 渲染主题
 - file
