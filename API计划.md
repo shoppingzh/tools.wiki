@@ -7,6 +7,8 @@
    - [x] find 查找
    - [x] findFirstLeaf 查找第一个叶子节点
    - [x] prune 剪枝
+   - [ ] filter 过滤
+   - [ ] clone 克隆树(浅)
 
 - echarts
    - [ ] withTheme(option) 渲染主题
