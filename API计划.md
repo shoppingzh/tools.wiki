@@ -10,7 +10,7 @@
    - [ ] filter 过滤
 
 - echarts
-   - [ ] withTheme(option) 渲染主题
+   - [x] withTheme(option) 渲染主题
 - file
    - [ ] getSizeDetail(): SizeDetail 获取文件大小详情
 - dom
